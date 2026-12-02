@@ -1,4 +1,4 @@
 flapi
 spotipy
-dotenv
+python-dotenv
 requests
